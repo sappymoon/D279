@@ -1,0 +1,87 @@
+<html>
+<head>
+    <title>Welcome to Taniti Home Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="header">
+        <header id="home-header"><a href="index.html"><img src=petshoplogo.png alt="header-img"></a>Paradigm Pet Professionals</header>
+        <nav class="navigation-bar">
+            <a href="index.html" id="link">Home</a>
+                <div class="dropdown">
+                    <div id="pet-link">Pet Info</div>
+                    <div class="droplinks" id="pet-link">
+                        <a href="dog.html"   >Dogs</a>
+                        <a href="cat.html"  >Cats</a>
+                        <a href="fish.html"  >Fish</a>
+                    </div>
+                </div>
+            <a href="contact.html" id="link">Contact</a>
+    </nav>
+
+    <hr/>
+    
+    <form>
+        <div class="form">
+            <label for="fname">First Name</label>
+            <br>
+            <input type="text" id="fname" name="firstname" placeholder="First Name" required>
+        </div>
+
+        <div class="form">
+            <label for="lname">Last Name</label>
+            <br>
+            <input type="text" id="lname" name="lastname" placeholder="Last Name" required>
+        </div>
+
+        <div class="form">
+            <label for="email">E-Mail Address</label>
+            <br>
+            <input type="email" id="email1" required/>
+        </div>
+
+        <div class="form">
+            <label for="email">Verify E-Mail Address</label>
+            <br>
+            <input type="email" id="email2" required/>
+        </div>
+
+        <div class="form">
+            <label for="email">Pet Name</label>
+            <br>
+            <input type="email" required/>
+        </div>
+
+        <div class="form">
+            <label for="email">Pet Type</label>
+            <br>
+            <input type="email" required/>
+        </div>
+
+        <div class="form">
+            <label for="email">Pet Age</label>
+            <br>
+            <input type="email" required/>
+        </div>
+
+        <div class="form">
+            <label for="subject">Questions</label>
+            <br>
+            <textarea id="subject" name="subject" placeholder="Type your questions here" style="height:100px"></textarea>
+        </div>
+
+        <button id="Submit">Submit</button>
+        
+    </form>
+    
+    <br><br><br>
+
+    <p id="verification"></p>
+
+</body>
+
+
+
+
+</html>
